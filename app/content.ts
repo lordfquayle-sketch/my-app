@@ -23,34 +23,34 @@ export const content = {
   riskStatus: 'ELEVATED',
 
   riskMonitor: {
-    updated: 'November 28, 2026 (Saturday; ZAR = Nov 26-27; NGN = Nov 24 single source, unverified; GHS = Nov 18; KES = Nov 12; EGP = Nov 9; others carried; Ebola, Sudan, Ethiopia NOT refreshed)',
+    updated: 'November 30, 2026 (Monday; NO new FX quotes verified since Nov 27 — all FX fields carry Nov 24-27 values; Ebola, Sudan, Ethiopia NOT refreshed)',
     overallScore: riskIndexValue,
     trend: 'STABLE',
-    drivers: ['S&P Lifts South Africa Rand Debt To BBB- (Investment Grade) And Foreign Currency To BB+, Stable — Moody Verdict Not In Sources, Fitch 11 Dec', 'Rand Hits R17.70 Overnight (Weakest Since Aug 2025), Rebounds About 1% To 17.37 On Gold And Platinum Bounce — Dollar Near 22-Month High, Fed Hike Expected In December', 'CBN Holds Policy Rate At 23% (Fifth Month Of Disinflation, 14.06% In October); Election Spending And Energy Risks Cited — Naira Not Verified After 13 Nov', 'South Africa October PPI 8.1% (From 6.2%); Stats SA Restates GDP 4.9% Larger; Gold About $3,620-3,670 After Dipping Below $3,500'],
+    drivers: ['South Africa: S&P Upgrade To BBB- (Local) / BB+ (Foreign) On 27 Nov; Moody Did NOT Upgrade, Kept Ba2 With Positive Outlook; Fitch (BB, Upgraded In June) Reviews 11 Dec', 'Rand Last Seen 17.37 After A 17.70 Overnight Low (Weakest Since Aug 2025) — Dollar Near 22-Month High, Fed Hike Expected 8-9 Dec', 'CBN Held 23% On 24 Nov — Naira 1,394.12 Is Single-Source And Unverified', 'Gold About $3,620-3,670 After Dipping Below $3,500; Oil Quotes $83-88 Differ By Source'],
     regions: [
       { region: 'East Africa', score: 96, trend: '→', color: '#ff3b3b' },
       { region: 'West Africa', score: 80, trend: '→', color: '#f5a623' },
       { region: 'North Africa', score: 78, trend: '→', color: '#f5a623' },
-      { region: 'Southern Africa', score: 80, trend: '↓', color: '#f5a623' },
+      { region: 'Southern Africa', score: 78, trend: '↓', color: '#f5a623' },
       { region: 'Central Africa', score: 99, trend: '→', color: '#ff3b3b' },
     ]
   },
 
   sovereignAlerts: [
-    { country: 'South Africa', flag: '🇿🇦', alert: 'S&P UPGRADES RAND DEBT TO INVESTMENT GRADE (BBB-); FOREIGN CURRENCY BB+. On 27 Nov S&P raised South Africa local-currency long-term rating to BBB- (lowest investment grade) from BB+ and the foreign-currency rating to BB+ from BB, both with stable outlooks; it cited improving public finances (a fourth consecutive primary surplus) and forecasts growth of 1.3% in 2026 and 1.7% on average in 2027-2029, weighing energy-cost risks. Moody had a positive outlook on Ba2 since May and called the October budget credit positive (debt likely peaked; 2026/27 deficit target 3.9% of GDP); its 27 Nov decision is not in my sources. Fitch is due 11 Dec. Stats SA also restated the economy about 4.9% larger. Market side: the rand touched R17.70 overnight on 25-26 Nov (weakest since August 2025), traded R17.535 at 16:32 SAST on 26 Nov, and was about R17.37 in early Friday trade (+1%) as gold rebounded and platinum rose nearly 5%; Investec flags political risk as the DA appears set to be frozen out of some metro coalitions, plus a narrowing rate differential with the US. October PPI rose to 8.1% y/y (6.2% in September; forecast 7.6%), mostly fuel. The SARB held 7.25% on a 4-3 vote on 19 Nov; next MPC 28 Jan.', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Nigeria', flag: '🇳🇬', alert: 'CBN HOLDS MPR AT 23%; NAIRA UNVERIFIED AFTER 13 NOV. On 24 Nov the MPC kept the policy rate at 23% and held all other parameters constant, citing five straight months of disinflation (October 14.06%), 2027 election spending risk and global energy concerns (BusinessDay, NAN, Techeconomy; a secondary site reports T-bill yields near 16.60%). The only post-13 Nov naira figure I have is a single-source 1,394.12 per dollar on 24 Nov with interbank turnover down 82% (dmarketforces); I could not confirm it against CBN NFEM data, so treat it as unverified. Last verified: NFEM 1,353.97 (13 Nov), parallel 1,435-1,441, reserves $54.87bn (12 Nov). Dangote IPO allotment status was not refreshed.', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Global Markets', flag: '🌍', alert: 'DOLLAR NEAR 22-MONTH HIGH; GOLD REBOUNDS FROM ONE-YEAR LOW; OIL REPORTED AT $83. Gold traded around $3,550 on 26 Nov after dipping below $3,500 earlier in the week, then spot rose 1.6% to $3,623 early on 27 Nov (about $3,668 in a later quote); platinum gained nearly 5%. A quote of oil at $83.12 (+3.7%) on 27 Nov appears in one SA rates site without naming the contract; Brent was about $88.4 on 24 Nov. The dollar is near a 22-month high ahead of an expected Fed rate hike at the 8-9 Dec meeting. For African FX the key channels are the dollar, gold (South Africa, Ghana, Zambia) and oil (Nigeria, Angola vs importers).', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Ghana', flag: '🇬🇭', alert: 'POLICY RATE CUT TO 11% ON 18 NOV; CEDI NOT REFRESHED. BoG cut the policy rate 300bp to 11% (rate alignment); October inflation 5.5%; cedi 11.73 on 18 Nov (down 10.6% YTD). Gold weakness is the swing factor for inflows. No newer cedi quote.', severity: 'LOW', color: '#00c48c' },
-    { country: 'Not Refreshed', flag: '⚠️', alert: 'EBOLA, SUDAN, ETHIOPIA, EGYPT FX, KENYA, SENEGAL, DANGOTE. Ebola: last verified Congo government 11,042 cases and 5,387 deaths on 10 Nov. Egypt pound last verified 54.15 on 9 Nov. Kenya shilling 129.96 on 12 Nov. Sudan and Ethiopia last verified late October and early November. Treat these fields as stale.', severity: 'LOW', color: '#00c48c' },
+    { country: 'South Africa', flag: '🇿🇦', alert: 'S&P UPGRADED; MOODY DID NOT; FITCH 11 DEC. On Friday night 27 Nov S&P raised South Africa local-currency rating to BBB- (investment grade) from BB+ and foreign-currency to BB+ from BB, both stable, citing sustained primary surpluses and declining debt (SABC, 28 Nov; the first S&P investment-grade rating for rand debt since 2017). Moody completed its periodic review on 27 Nov without an upgrade: Ba2 with a positive outlook remains, and it has said an upgrade could come within a year or so of the May outlook change. Fitch upgraded South Africa to BB from BB- in June 2026 (its first upgrade in about 21 years) and reviews again on 11 Dec. National Treasury says the decision reflects years of fiscal credibility work and Operation Vulindlela. Market: the rand touched R17.70 on 25-26 Nov, traded 17.535 on 26 Nov and about 17.37 in early trade on 27 Nov; October PPI was 8.1% and CPI 5.2%; SARB held 7.25% on a 4-3 vote (next MPC 28 Jan; RMB expects +25bp). I have no Friday close or Monday quote.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'Nigeria', flag: '🇳🇬', alert: 'CBN HELD MPR AT 23% ON 24 NOV; NAIRA UNVERIFIED. The MPC kept the policy rate at 23% and all other parameters constant, citing five months of disinflation (October CPI 14.06%), 2027 election spending and energy risks. The only post-13 Nov naira quote I have is 1,394.12 per dollar on 24 Nov from one source with interbank turnover down 82%; the last verified NFEM print was 1,353.97 on 13 Nov, parallel 1,435-1,441, reserves $54.87bn (12 Nov). Use the CBN NFEM close before quoting the naira. Dangote IPO allotment status not refreshed.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'Global Markets', flag: '🌍', alert: 'DOLLAR NEAR 22-MONTH HIGH; FED HIKE EXPECTED 8-9 DEC. Last verified: gold about $3,620-3,670 on 27 Nov after dipping below $3,500 earlier that week; platinum gained nearly 5% on 27 Nov; oil quotes ranged $83-88 (one SA site had $83.12 on 27 Nov, Brent about $88.4 on 24 Nov). No Monday 30 Nov market quotes are in my sources.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'Ghana', flag: '🇬🇭', alert: 'POLICY RATE 11% (CUT 300BP ON 18 NOV). October inflation 5.5%; cedi 11.73 on 18 Nov, down 10.6% YTD. Not refreshed since.', severity: 'LOW', color: '#00c48c' },
+    { country: 'Not Refreshed', flag: '⚠️', alert: 'EBOLA, SUDAN, ETHIOPIA, EGYPT FX, KENYA, SENEGAL, DANGOTE. Ebola: last verified Congo government 11,042 cases and 5,387 deaths (10 Nov). Egypt pound 54.15 (9 Nov). Kenya shilling 129.96 (12 Nov). Sudan and Ethiopia last verified late October and early November. Treat these fields as stale.', severity: 'LOW', color: '#00c48c' },
   ],
 
   featuredSignal: {
-    title: 'S&P LIFTS SOUTH AFRICA RAND DEBT TO INVESTMENT GRADE BBB- — RAND R17.70 LOW THEN 17.37 — CBN HOLDS 23% — GOLD REBOUNDS — DOLLAR NEAR 22-MONTH HIGH',
-    body: 'November 28, 2026. S&P raised South Africa local-currency rating to BBB- (investment grade for rand debt) and foreign-currency to BB+, stable outlooks, on 27 Nov; Moody decision not in my sources and Fitch is due 11 Dec. The rand hit R17.70 overnight, its weakest since August 2025, then rebounded about 1% to 17.37 in early Friday trade as gold and platinum bounced. The CBN held its policy rate at 23% on 24 Nov. Gold is about $3,620-3,670 after dipping below $3,500; the dollar is near a 22-month high before an expected December Fed hike. October PPI in South Africa rose to 8.1%. The naira, cedi, Kenya shilling, Egypt pound, Ebola, Sudan and Ethiopia were not refreshed. 33 days to 31 Dec.',
-    tag: 'NOVEMBER 28 SIGNAL',
+    title: 'S&P LIFTS SOUTH AFRICA TO BBB- LOCAL / BB+ FOREIGN — MOODY HOLDS BA2 POSITIVE — FITCH 11 DEC — RAND 17.37 AFTER 17.70 LOW — CBN HOLDS 23%',
+    body: 'November 30, 2026. S&P upgraded South Africa on 27 Nov (local-currency BBB-, foreign-currency BB+, stable). Moody did not: it completed its periodic review and kept Ba2 with a positive outlook. Fitch, which upgraded to BB in June, reviews on 11 Dec. The rand was last seen near 17.37 after touching 17.70 on 25-26 Nov; the dollar is near a 22-month high ahead of an expected Fed hike on 8-9 Dec. The CBN held 23% on 24 Nov; the naira quote of 1,394.12 is single-source. Monday FX, gold, oil, Ebola, Sudan, Ethiopia and Egypt were not refreshed. 31 days to 31 Dec.',
+    tag: 'NOVEMBER 30 SIGNAL',
     color: '#f5a623',
     author: 'Lord Fiifi Quayle',
-    date: 'November 28, 2026',
+    date: 'November 30, 2026',
   },
 
   pressureMap: [
@@ -63,28 +63,28 @@ export const content = {
   ],
 
   whatMattersNow: [
-    { title: 'SOUTH AFRICA: GOOD NEWS ON CREDIT, STRESS ON THE CURRENCY', body: 'S&P moved rand debt to BBB- and foreign debt to BB+. The rand still printed R17.70, driven by the dollar, weaker gold and platinum, and coalition risk. The credit story supports bonds more than the spot rate in the short run. Remaining dates: Moody decision (not in my sources), Fitch 11 Dec, Fed 8-9 Dec, SARB 28 Jan.', icon: '🇿🇦' },
-    { title: 'FED HIKE IN DECEMBER IS THE GLOBAL DRIVER', body: 'The dollar is near a 22-month high on expectations of a hike at the 8-9 Dec meeting. That keeps pressure on frontier and emerging currencies and narrows the interest-rate gap for South Africa.', icon: '💵' },
-    { title: 'NIGERIA: HOLD AT 23%, VERIFY THE NAIRA', body: 'The MPC kept policy tight given election spending and energy risks. The naira figure of 1,394.12 is single-source and could not be matched to NFEM data. Pull the official NFEM close before relying on it.', icon: '🏦' },
-    { title: 'WHAT IS STALE', body: 'Ebola, Sudan, Ethiopia, Senegal, Dangote allotment, Egypt FX (9 Nov), KES (12 Nov), GHS (18 Nov), ZMW, UGX. Use source dates.', icon: '⚠️' },
+    { title: 'RATINGS SCORECARD: ONE UPGRADE, ONE HOLD, ONE DUE', body: 'S&P upgraded on 27 Nov; Moody kept Ba2 with a positive outlook; Fitch (BB) reviews 11 Dec. The two agencies with a positive outlook (S&P before the move, Moody now) mean the sovereign is on an upgrade path, but the rand reacts more to the dollar, gold and platinum than to ratings in the short run.', icon: '🇿🇦' },
+    { title: 'FED 8-9 DEC IS THE GLOBAL DRIVER', body: 'The dollar is near a 22-month high on an expected December hike. That keeps pressure on frontier and emerging currencies and narrows South Africa rate differential. SARB next meets on 28 Jan.', icon: '💵' },
+    { title: 'NIGERIA: VERIFY BEFORE QUOTING', body: 'The CBN held at 23%. The naira level after 13 Nov is single-source and thin-volume. Pull the NFEM close before reporting it.', icon: '🏦' },
+    { title: 'WHAT IS STALE', body: 'All Monday quotes, Ebola, Sudan, Ethiopia, Senegal, Dangote allotment, Egypt FX (9 Nov), KES (12 Nov), GHS (18 Nov), ZMW, UGX. Use source dates in each field.', icon: '⚠️' },
   ],
 
   insight1: {
-    title: 'AN INVESTMENT-GRADE RATING FOR RAND DEBT DID NOT STOP THE RAND FROM HITTING ITS WEAKEST LEVEL SINCE AUGUST 2025',
-    body: 'The market has priced the upgrade for months: Investec and others flagged it as expected, and the rand fell in the run-up as gold weakened and the dollar rose. S&P local-currency BBB- helps domestic bond investors and the cost of rand borrowing; the foreign-currency BB+ is still one notch short of investment grade. In the short run the rand follows gold, platinum and US rate expectations, as seen when platinum gained nearly 5% and the rand rose 1% on the same day. Political risk is the second factor: the DA possibly being frozen out of metro coalitions raised fears of a leftward policy turn.',
-    conclusion: 'THE UPGRADE IS A MEDIUM-TERM POSITIVE FOR BONDS AND FUNDING COSTS. THE RAND NEAR TERM TRACKS GOLD, THE DOLLAR AND COALITION HEADLINES.',
+    title: 'RATINGS ARE CONVERGING UPWARD, BUT AT DIFFERENT SPEEDS: S&P INVESTMENT GRADE ON RAND DEBT, MOODY WAITING, FITCH IN BETWEEN',
+    body: 'S&P now rates rand debt BBB- and foreign debt BB+; Fitch is at BB for both after its June upgrade; Moody is at Ba2 with a positive outlook. That spread matters for index eligibility and for the foreign-currency ceiling, which most global bond indices use, and for what a second upgrade would signal. The 11 Dec Fitch review is the next test. The rand story is separate: the currency has followed gold, platinum and the dollar, and touched 17.70 within days of the S&P announcement.',
+    conclusion: 'CREDIT STORY IS IMPROVING; THE RAND IS DRIVEN BY GLOBAL FLOWS. WATCH FITCH ON 11 DEC AND THE FED ON 8-9 DEC.',
   },
 
   insight2: {
-    title: 'SOUTH AFRICA INFLATION PRESSURE IS COMING FROM THE PRODUCER SIDE: PPI 8.1% IS A WARNING FOR CPI AFTER OCTOBER',
-    body: 'Producer inflation accelerated to 8.1% in October from 6.2%, above the 7.6% expected, with fuel the main upward driver and food also rising after two months of declines. CPI was already 5.2% in October and the SARB held on a 4-3 vote with three members favouring a hike. A weaker rand (R17.4-17.7) passes through to fuel and imported inputs with a lag, so the pipeline pressure argues that the next MPC, on 28 Jan, carries real hike risk, consistent with RMB expectation of +25bp. The offsets are lower oil from its October highs and the temporary fuel-levy relief.',
-    conclusion: 'PPI IS A LEADING SIGNAL. WITH A WEAK RAND AND PPI AT 8.1%, WATCH NOVEMBER CPI AND THE JANUARY MPC FOR HIKE RISK.',
+    title: 'DATA DISCIPLINE: SEVERAL TERMINAL FIELDS ARE NOW A WEEK OR MORE OLD, AND THE NAIRA QUOTE IS SINGLE-SOURCE',
+    body: 'The last verified quotes are ZAR Nov 27, NGN (official) Nov 13, EGP Nov 9, KES Nov 12, GHS Nov 18, ZMW Oct 29 and UGX Oct 22. The naira figure of 1,394.12 appears in only one source and coincided with an 82% fall in turnover. Rather than present stale numbers as current, each field in this file is labelled with its date. A good fix would be a small script or data feed that fetches CBN NFEM, BoG interbank, CBK and CBE rates each morning and writes the date next to each number.',
+    conclusion: 'TREAT UNDATED CARRIED VALUES AS STALE. AUTOMATING FX FETCHES FROM CENTRAL-BANK SOURCES WOULD REMOVE THE LAG.',
   },
 
   brief: {
-    week: '48',
-    title: 'SATURDAY NOVEMBER 28: S&P UPGRADES SA RAND DEBT TO BBB-, RAND R17.70 LOW THEN 17.37, CBN HOLDS 23%, GOLD REBOUNDS, DOLLAR NEAR 22-MONTH HIGH',
-    body: 'S&P raised South Africa local-currency rating to BBB- (investment grade) and foreign-currency to BB+, stable, on 27 Nov; Moody decision not in my sources; Fitch due 11 Dec. The rand hit R17.70 overnight (weakest since Aug 2025) then rebounded about 1% to 17.37 as gold and platinum bounced; South Africa PPI 8.1% in October. The CBN held its policy rate at 23% on 24 Nov. Gold about $3,620-3,670, dollar near a 22-month high, Fed hike expected 8-9 Dec. Naira (1,394.12 single source), cedi, shilling, Egypt pound, Ebola, Sudan and Ethiopia not refreshed. 33 days to 31 Dec.',
+    week: '49',
+    title: 'MONDAY NOVEMBER 30: S&P UPGRADES SA, MOODY HOLDS BA2 POSITIVE, FITCH 11 DEC, RAND 17.37 AFTER 17.70 LOW, CBN HOLDS 23%',
+    body: 'S&P raised South Africa local-currency rating to BBB- (investment grade) and foreign-currency to BB+, stable, on 27 Nov. Moody did not upgrade: it kept Ba2 with a positive outlook. Fitch (BB since June) reviews on 11 Dec. The rand was last seen near 17.37 after a 17.70 overnight low; the dollar is near a 22-month high ahead of an expected Fed hike on 8-9 Dec; gold about $3,620-3,670 last verified. The CBN held 23% on 24 Nov; the naira quote (1,394.12) is single-source. No Monday FX, Ebola, Sudan, Ethiopia or Egypt updates verified. 31 days to 31 Dec.',
   },
 
   fxRates: {
@@ -105,14 +105,14 @@ export const content = {
   },
 
   signals: [
-    { time: '09:30:00', signal: 'FX. ZAR ~17.37 (early Fri 27 Nov, +1%; Reuters R17.535 at 16:32 SAST 26 Nov; overnight low R17.70, weakest since Aug 2025; Rateweb ref 17.5365 early 27 Nov; Friday close not in sources) | NGN 1,394.12 (24 Nov single source, UNVERIFIED vs NFEM; last NFEM 1,353.97 on 13 Nov) | STALE: GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
-    { time: '09:15:00', signal: 'SOUTH AFRICA RATINGS (27 Nov). S&P: local-currency BBB- (from BB+), foreign-currency BB+ (from BB), stable; fourth consecutive primary surplus; growth 1.3% 2026, 1.7% avg 2027-29. Moody: Ba2 with positive outlook since May, MTBPS credit positive, deficit target 3.9%; decision not in sources. Fitch 11 Dec. Stats SA GDP restated 4.9% larger. Investec: political risk from DA possibly frozen out of metro coalitions.', detail: 'HIGH', type: 'ALERT', tag: 'MACRO SIGNAL', country: 'ZAR' },
-    { time: '09:00:00', signal: 'COMMODITIES/DOLLAR. Gold ~$3,550 on 26 Nov after dipping below $3,500; spot $3,623 early 27 Nov (+1.6%), ~$3,668 in a later quote; platinum +~5% on 27 Nov. Oil quote $83.12 (+3.7%) on 27 Nov from one SA site (contract unspecified); Brent ~$88.4 on 24 Nov. Dollar near 22-month high; Fed hike expected 8-9 Dec.', detail: 'HIGH', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
-    { time: '08:45:00', signal: 'NIGERIA. CBN MPC 24 Nov: MPR held at 23%, other parameters constant; five months of disinflation (Oct 14.06%); 2027 election spending and energy risks. T-bill yields ~16.60% (secondary). Dangote IPO allotment status not refreshed.', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'NGN' },
-    { time: '08:30:00', signal: 'SOUTH AFRICA DATA. October PPI 8.1% y/y (Sep 6.2%; forecast 7.6%), fuel main driver. CPI Oct 5.2%. SARB repo 7.25% (4-3), next MPC 28 Jan; RMB expects +25bp. JSE Industrials 132,490, Resources 104,880 (26 Nov).', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'ZAR' },
-    { time: '08:15:00', signal: 'GHANA. BoG policy rate 11% after 300bp cut (18 Nov); Oct inflation 5.5%; cedi 11.73 (18 Nov); YTD depreciation 10.6%.', detail: 'LOW', type: 'INFO', tag: 'MACRO SIGNAL', country: 'GHS' },
-    { time: '08:00:00', signal: 'NOT REFRESHED THIS CYCLE: Ebola counts (last Congo govt 11,042 cases / 5,387 deaths on 10 Nov), Sudan, Ethiopia, Senegal, Egypt FX after 9 Nov, KES after 12 Nov, Dangote allotment, Moody decision. Treat related fields as stale.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
-    { time: '07:45:00', signal: 'SOURCE NOTES: Naira 1,394.12 is single-source. Rand quotes vary by time (17.70 low, 17.535 close 26 Nov, 17.37 early 27 Nov). Gold quotes mix spot and later prints. Oil quote unspecified. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '09:30:00', signal: 'FX (NO NEW QUOTES THIS CYCLE). ZAR ~17.37 (early Fri 27 Nov; low 17.70 on 25-26 Nov) | NGN 1,394.12 (24 Nov single source, UNVERIFIED; last NFEM 1,353.97 on 13 Nov) | STALE: GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
+    { time: '09:15:00', signal: 'SOUTH AFRICA RATINGS. S&P (27 Nov): local BBB- (from BB+), foreign BB+ (from BB), stable. Moody (27 Nov): periodic review completed, NO upgrade, Ba2 positive outlook maintained (SABC 28 Nov). Fitch: BB (upgraded from BB- in June 2026), next review 11 Dec. Treasury welcomed S&P decision; Standard Bank economist says the country is on the right track.', detail: 'HIGH', type: 'ALERT', tag: 'MACRO SIGNAL', country: 'ZAR' },
+    { time: '09:00:00', signal: 'GLOBAL. Dollar near 22-month high; Fed hike expected 8-9 Dec. Last verified: gold ~$3,620-3,670 (27 Nov); platinum +~5% 27 Nov; oil quotes $83-88 (contract/date differ). No 30 Nov quotes in sources.', detail: 'MEDIUM', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '08:45:00', signal: 'NIGERIA. CBN MPC 24 Nov: MPR held 23%, other parameters constant; five months of disinflation (Oct 14.06%); election spending and energy risks. Naira after 13 Nov unverified. Dangote allotment status not refreshed.', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'NGN' },
+    { time: '08:30:00', signal: 'SOUTH AFRICA DATA. October PPI 8.1% y/y (Sep 6.2%); CPI 5.2%; SARB 7.25% (4-3 hold 19 Nov), next MPC 28 Jan; RMB expects +25bp.', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'ZAR' },
+    { time: '08:15:00', signal: 'GHANA. BoG policy rate 11% (cut 300bp 18 Nov); Oct inflation 5.5%; cedi 11.73 (18 Nov); depreciation 10.6% YTD.', detail: 'LOW', type: 'INFO', tag: 'MACRO SIGNAL', country: 'GHS' },
+    { time: '08:00:00', signal: 'NOT REFRESHED THIS CYCLE: Ebola counts (last Congo govt 11,042 cases / 5,387 deaths on 10 Nov), Sudan, Ethiopia, Senegal, Egypt FX after 9 Nov, KES after 12 Nov, Dangote allotment, all Monday quotes. Treat related fields as stale.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '07:45:00', signal: 'SOURCE NOTES: Naira 1,394.12 is single-source. Rand quotes vary by time. Gold quotes mix spot and later prints. Oil quote contract unspecified. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
   ],
 
   heatMap,
@@ -122,14 +122,14 @@ export const content = {
     { code: 'GHS', country: 'Ghana', rate: '11.73', change: '-10.6% YTD (BoG, 18 Nov)', stress: 'MODERATE', ytd: '-10.6%', color: '#f5a623' },
     { code: 'KES', country: 'Kenya', rate: '129.96', change: 'flat 3 weeks (12 Nov)', stress: 'LOW', ytd: '—', color: '#00c48c' },
     { code: 'EGP', country: 'Egypt', rate: '54.15', change: 'last verified 9 Nov (stale)', stress: 'ELEVATED', ytd: '-12%', color: '#f5a623' },
-    { code: 'ZAR', country: 'South Africa', rate: '17.37', change: '-6.0% since 10 Nov', stress: 'HIGH', ytd: '—', color: '#ff3b3b' },
+    { code: 'ZAR', country: 'South Africa', rate: '17.37', change: '-6.0% since 10 Nov (27 Nov)', stress: 'HIGH', ytd: '—', color: '#ff3b3b' },
     { code: 'UGX', country: 'Uganda', rate: '4,205', change: '-6.6% 30d (22 Oct, stale)', stress: 'HIGH', ytd: '—', color: '#ff3b3b' },
     { code: 'ZMW', country: 'Zambia', rate: '20.57', change: '-9% 90d (29 Oct, stale)', stress: 'ELEVATED', ytd: '—', color: '#f5a623' },
     { code: 'XOF', country: 'WAEMU', rate: '587.40', change: 'EUR peg', stress: 'LOW', ytd: '—', color: '#00c48c' },
   ],
 
   elections: [
-    { country: 'South Africa', flag: '🇿🇦', date: '11 Dec Fitch — 28 Jan SARB', type: 'Ratings / Coalitions', risk: 'MEDIUM', note: 'S&P BBB- local / BB+ foreign (27 Nov). Moody decision not in sources. Metro coalition risk.', color: '#f5a623' },
+    { country: 'South Africa', flag: '🇿🇦', date: '11 Dec Fitch — 28 Jan SARB', type: 'Ratings / Coalitions', risk: 'MEDIUM', note: 'S&P BBB- local / BB+ foreign (27 Nov). Moody held Ba2 positive. Fitch BB. Metro coalition risk.', color: '#f5a623' },
     { country: 'United States', flag: '🇺🇸', date: 'Fed 8-9 Dec — Hike Expected', type: 'Central Bank', risk: 'HIGH', note: 'Dollar near 22-month high.', color: '#ff3b3b' },
     { country: 'Nigeria', flag: '🇳🇬', date: 'CBN Held 23% (24 Nov)', type: 'Central Bank / Politics', risk: 'MEDIUM', note: 'Election spending risk. Naira unverified.', color: '#f5a623' },
     { country: 'Ghana', flag: '🇬🇭', date: 'BoG Cut To 11% (18 Nov)', type: 'Central Bank', risk: 'LOW', note: 'Cedi 11.73 (18 Nov), inflation 5.5%.', color: '#00c48c' },
@@ -139,13 +139,13 @@ export const content = {
   ],
 
   debtMaturities: [
-    { country: 'South Africa', flag: '🇿🇦', amount: 'Rand debt', instrument: 'S&P Local-Currency Rating', maturity: 'UPGRADED TO BBB- (INVESTMENT GRADE) 27 NOV', risk: 'LOW', color: '#00c48c' },
+    { country: 'South Africa', flag: '🇿🇦', amount: 'Rand debt', instrument: 'S&P Local-Currency Rating', maturity: 'UPGRADED TO BBB- (INVESTMENT GRADE) 27 NOV — MOODY HELD BA2 POSITIVE', risk: 'LOW', color: '#00c48c' },
     { country: 'Nigeria', flag: '🇳🇬', amount: '$1.6bn', instrument: 'Dangote Refinery IPO', maturity: 'ALLOTMENT/DEBUT STATUS NOT CONFIRMED', risk: 'LOW', color: '#00c48c' },
     { country: 'Ghana', flag: '🇬🇭', amount: 'Policy rate 11%', instrument: 'Monetary Policy Rate', maturity: 'CUT 300BP 18 NOV', risk: 'LOW', color: '#00c48c' },
     { country: 'Egypt', flag: '🇪🇬', amount: '$5.3bn', instrument: 'Saudi Deposits At CBE (maturing in October)', maturity: 'ROLLOVER STATUS NOT CONFIRMED', risk: 'MEDIUM', color: '#f5a623' },
     { country: 'Ethiopia', flag: '🇪🇹', amount: '$1.0bn', instrument: 'Eurobond 6.625%', maturity: 'Defaulted — Conflict', risk: 'CRITICAL', color: '#ff3b3b' },
     { country: 'Senegal', flag: '🇸🇳', amount: 'NEW BOND 7.25%', instrument: 'Government Bond', maturity: 'US WANTS DEBT RESTRUCTURING WITHIN A YEAR', risk: 'CRITICAL', color: '#ff3b3b' },
-    { country: 'Angola', flag: '🇦🇴', amount: '$1.8bn', instrument: 'Eurobond', maturity: 'Q4 2026 — OIL QUOTE UNSETTLED ($83-88)', risk: 'MEDIUM', color: '#f5a623' },
+    { country: 'Angola', flag: '🇦🇴', amount: '$1.8bn', instrument: 'Eurobond', maturity: 'Q4 2026 — OIL QUOTES $83-88 UNSETTLED', risk: 'MEDIUM', color: '#f5a623' },
     { country: 'Zambia', flag: '🇿🇲', amount: 'Post-Restructuring + $255m Lobito AfDB', instrument: 'Bilateral + Eurobond + AfDB', maturity: 'ZMW ~20.6 (29 OCT, STALE) — GOLD WEAKNESS', risk: 'MEDIUM', color: '#f5a623' },
   ],
 
@@ -154,7 +154,7 @@ export const content = {
     { country: 'Angola', flag: '🇦🇴', primary: 'Oil', exposure: 'VERY HIGH', gdpShare: '45%', revenueShare: '80%', price2026: '~$83-88', fiscalBreakeven: '$78/bbl (est.)', breakevenNote: 'NEAR EST. BREAKEVEN +$5-10', trend: '↓', risk: 'MEDIUM' },
     { country: 'Ghana', flag: '🇬🇭', primary: 'Gold/Oil/Cocoa', exposure: 'MEDIUM', gdpShare: '15%', revenueShare: '35%', price2026: '~$3,620-3,670/oz (27 Nov)', fiscalBreakeven: '$1,800/oz (est.)', breakevenNote: 'GOLD WELL ABOVE EST. BREAKEVEN BUT FAR BELOW JAN RECORD', trend: '↔️', risk: 'MEDIUM' },
     { country: 'Zambia', flag: '🇿🇲', primary: 'Copper', exposure: 'VERY HIGH', gdpShare: '12%', revenueShare: '70%', price2026: '~$12,950/t (26 Oct, stale)', fiscalBreakeven: '$5.50/lb (est.)', breakevenNote: 'COPPER NOT RE-CHECKED SINCE 26 OCT', trend: '→', risk: 'MEDIUM' },
-    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,620-3,670/oz; platinum +~5% on 27 Nov', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'PPI 8.1% — RAND R17.37-17.70', trend: '↔️', risk: 'MEDIUM' },
+    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,620-3,670/oz (27 Nov)', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'PPI 8.1% — RAND 17.37 (27 NOV)', trend: '↔️', risk: 'MEDIUM' },
     { country: 'DRC', flag: '🇨🇩', primary: 'Cobalt/Copper/Gold', exposure: 'VERY HIGH', gdpShare: '35%', revenueShare: '70%', price2026: 'Cobalt not re-checked', fiscalBreakeven: 'N/A', breakevenNote: 'EBOLA STATUS NOT REFRESHED (LAST 5,387 DEAD, 10 NOV)', trend: '↓', risk: 'CRITICAL' },
     { country: 'Egypt', flag: '🇪🇬', primary: 'Gas/Suez/Tourism', exposure: 'MEDIUM', gdpShare: '12%', revenueShare: '35%', price2026: 'EGP 54.15 (9 Nov, stale)', fiscalBreakeven: 'N/A', breakevenNote: 'POUND LEVEL NOT VERIFIED SINCE 9 NOV', trend: '→', risk: 'MEDIUM' },
   ],
@@ -163,7 +163,7 @@ export const content = {
     { country: 'SUDAN', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'STATUS NOT REFRESHED THIS CYCLE', color: '#ff3b3b' },
     { country: 'DRC', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'EBOLA LAST 5,387 DEAD (10 NOV) — NOT REFRESHED', color: '#ff3b3b' },
     { country: 'ETHIOPIA', cds: 550, delta: '+98', bond: '-5.4pts', fx: '-0.9%', signal: 'STATUS NOT REFRESHED — DRONE WAR', color: '#ff3b3b' },
-    { country: 'SOUTH AFRICA', cds: 185, delta: '+18', bond: '+0.8pts', fx: '-6.0%', signal: 'S&P BBB- LOCAL, BB+ FOREIGN — RAND R17.70 LOW THEN 17.37 — PPI 8.1%', color: '#f5a623' },
+    { country: 'SOUTH AFRICA', cds: 185, delta: '+18', bond: '+0.8pts', fx: '-6.0%', signal: 'S&P BBB- LOCAL / BB+ FOREIGN — MOODY HOLD — FITCH 11 DEC', color: '#f5a623' },
     { country: 'NIGERIA', cds: 350, delta: '+20', bond: '-1.0pts', fx: '-2.9%', signal: 'CBN HOLD 23% — NAIRA UNVERIFIED (1,394 SINGLE SOURCE)', color: '#f5a623' },
     { country: 'KENYA', cds: 205, delta: '+35', bond: '-1.9pts', fx: '0.0%', signal: 'SHILLING FLAT 129.96 (12 NOV) — CPI 7.3%', color: '#f5a623' },
     { country: 'EGYPT', cds: 0, delta: 'N/A', bond: 'N/A', fx: '-1%', signal: 'POUND LAST VERIFIED 54.15 (9 NOV)', color: '#f5a623' },
