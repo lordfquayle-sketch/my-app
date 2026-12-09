@@ -23,34 +23,34 @@ export const content = {
   riskStatus: 'ELEVATED',
 
   riskMonitor: {
-    updated: 'December 7, 2026 (Monday; NO verified FX after early 4 Dec — all FX fields carry earlier values; Ebola, Sudan, Ethiopia NOT refreshed)',
+    updated: 'December 8, 2026 (Tuesday; NO verified FX after early 4 Dec — all FX fields carry earlier values; Ebola, Ethiopia, oil NOT refreshed)',
     overallScore: riskIndexValue,
     trend: 'STABLE',
-    drivers: ['Fed Meets 8-9 Dec — A 25bp Hike Was About 88% Priced On 4 Dec — Dollar Strength Is The Main Driver Of African FX', 'South Africa Q3 GDP +0.4% q/q (Q2 Revised To -0.1%), Mining -5.9% — Rand About 17.55 On 4 Dec — Fitch Reviews 11 Dec', 'Gambia: Barrow Wins Third Term With 39.3% (Darboe 34%, Conceded) — ECOWAS Observers Praise A Calm Vote', 'Gold About $3,748 (4 Dec) — Oil, Naira, Cedi, Shilling, Egypt Pound Not Refreshed'],
+    drivers: ['Fed Decides 9 Dec Tomorrow — A 25bp Hike Was About 88% Priced On 4 Dec; Dollar Strength Remains The Main Driver Of African FX', 'DRC: Kabila-Led FRN Advances Toward Uvira Near The Burundi Border; Congo Army Accuses Rwanda Of Planning A Burundi Attack; Contact Group Demands FRN Halt And Rwanda Withdraw', 'Sudan: Egypt Warns Of A Build-Up On The Eastern Border (Army Claims About 10,000 RSF Fighters, Unverified); Trump Ties US Africa Troop Presence To A Shutdown Threat; Djibouti Base Within Houthi Range', 'Fitch Reviews South Africa 11 Dec (After S&P Upgrade And Moody Hold); Egypt CBE 17 Dec; Gold About $3,748 On 4 Dec'],
     regions: [
       { region: 'East Africa', score: 96, trend: '→', color: '#ff3b3b' },
-      { region: 'West Africa', score: 78, trend: '↓', color: '#f5a623' },
+      { region: 'West Africa', score: 78, trend: '→', color: '#f5a623' },
       { region: 'North Africa', score: 78, trend: '→', color: '#f5a623' },
       { region: 'Southern Africa', score: 78, trend: '→', color: '#f5a623' },
-      { region: 'Central Africa', score: 99, trend: '→', color: '#ff3b3b' },
+      { region: 'Central Africa', score: 99, trend: '↑', color: '#ff3b3b' },
     ]
   },
 
   sovereignAlerts: [
-    { country: 'United States / Fed', flag: '🏦', alert: 'FED DECIDES 8-9 DEC; A 25BP HIKE WAS ABOUT 88% PRICED ON 4 DEC. This is the dominant external driver for African currencies: the dollar has been near a 22-month high and the rand, naira and other frontier currencies have weakened with it. I have no verified post-4 Dec market pricing, so confirm the odds before quoting them. A hawkish signal for 2027 would matter as much as the decision itself.', severity: 'HIGH', color: '#ff3b3b' },
-    { country: 'South Africa', flag: '🇿🇦', alert: 'Q3 GDP +0.4% q/q, MINING DOWN 5.9%; RAND ABOUT 17.55; FITCH 11 DEC. Stats SA (2 Dec): the economy returned to growth in Q3 (+0.4% q/q) after a revised -0.1% in Q2, but mining fell 5.9% in the quarter. The rand was about 17.55 per dollar early on 4 Dec, down roughly 1% ahead of the US jobs report (Business Recorder). S&P upgraded rand debt to BBB- on 27 Nov; Moody kept Ba2 with a positive outlook; Fitch (BB) reviews on 11 Dec. SARB held 7.25% on a 4-3 vote on 19 Nov; next MPC 28 Jan. I have no quote after early 4 Dec.', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Gambia', flag: '🇬🇲', alert: 'BARROW WINS A THIRD TERM WITH 39.3%; DARBOE CONCEDES. The IEC declared Adama Barrow (NPP) the winner on 6 Dec with 309,774 votes (39.3%), ahead of Ousainou Darboe (UDP) with 272,222 (34%), in a seven-candidate field with 1,146,474 registered voters and 1,773 polling stations. Darboe conceded and congratulated Barrow; the ECOWAS observer mission praised turnout and calm. The outcome follows criticism over a broken two-term pledge, high prices and irregular migration. A plurality win without a majority threshold keeps legitimacy questions alive for the opposition.', severity: 'LOW', color: '#00c48c' },
-    { country: 'Nigeria', flag: '🇳🇬', alert: 'CBN HELD 23% ON 24 NOV; NAIRA NOT VERIFIED AFTER 13 NOV. The only post-13 Nov naira quote I have is a single-source 1,394.12 on 24 Nov (interbank turnover down 82%); the last verified NFEM was 1,353.97 on 13 Nov. Dangote IPO allotment status not refreshed. Use the CBN NFEM close before quoting any naira level.', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Not Refreshed', flag: '⚠️', alert: 'EBOLA, SUDAN, ETHIOPIA, EGYPT FX, KENYA, GHANA, SENEGAL, OIL. Ebola last verified: Congo government 11,042 cases / 5,387 deaths on 10 Nov. Egypt pound 54.15 (9 Nov), cedi 11.73 (18 Nov), shilling 129.96 (12 Nov). Oil last quotes $83-88 (24-27 Nov). Headlines I did not verify: a boat capsizing off Mauritania with about 224 dead; a Swiss court reportedly raising the sentence of Gambian ex-minister Ousman Sonko to life. Treat these fields as stale.', severity: 'LOW', color: '#00c48c' },
+    { country: 'DRC / Great Lakes', flag: '🇨🇩', alert: 'FRN ADVANCES TOWARD UVIRA; CONGO ARMY ACCUSES RWANDA OF PLANNING A BURUNDI ATTACK. On 7 Dec the Congolese army said the Kabila-led FRN coalition is breaking the ceasefire, killing civilians and causing new displacement, and that Rwanda plans an attack on Burundi (Reporter.cd via Rio Times); families are fleeing fighting near Uvira, a town close to the Burundi border. The International Contact Group on the Great Lakes (chaired by France; includes the US, Britain, the EU, Belgium and Canada) called on the FRN to cease its advance toward Uvira, on Rwanda to cease all military support to the FRN and withdraw its forces without preconditions, and said "there can be no military solution". Congo reserves the right to take all necessary measures. Burundi army separately denies its soldiers fired into Congo. No response from Rwanda or Kabila had been found by late 7 Dec, so the Burundi-attack claim is untested. Context: the US sanctioned Rwanda Ministry of Defence over M23 support on 28 Oct.', severity: 'CRITICAL', color: '#ff3b3b' },
+    { country: 'Sudan / Horn / US Posture', flag: '🇸🇩', alert: 'EGYPT WARNS OF BORDER BUILD-UP; TRUMP TIES US AFRICA TROOPS TO A SHUTDOWN THREAT. Cairo warned of a build-up on Sudan eastern border (Gedaref) on 7 Dec; Sudan army-aligned government says about 10,000 RSF fighters are in the area, a figure no official or independent source has confirmed. Burhan told the RSF to lay down arms in a Khartoum speech on 7 Dec; his side keeps rejecting mediation while the RSF has been more open to talks. Sudan accuses neighbours of backing the RSF, which they deny; Ethiopia rejected an accusation last month that it backed the Blue Nile offensive. Separately, Trump tied the US military presence abroad to a possible government shutdown, naming no African country, number or date; reporting says Houthi advances put the US base in Djibouti within missile and drone range, and the Pentagon review of US forces in Europe has been postponed. Treat all force-size claims as unverified.', severity: 'HIGH', color: '#ff3b3b' },
+    { country: 'United States / Fed', flag: '🏦', alert: 'FED DECIDES 9 DEC; HIKE ABOUT 88% PRICED ON 4 DEC. This remains the dominant external driver for African currencies. I have no verified pricing after 4 Dec. Guidance on the 2027 pace of hikes matters as much as the decision.', severity: 'HIGH', color: '#ff3b3b' },
+    { country: 'South Africa', flag: '🇿🇦', alert: 'FITCH 11 DEC; RAND LAST SEEN 17.55 (4 DEC); PORT OUTAGE HEADLINE. Q3 GDP grew 0.4% q/q after a revised -0.1% in Q2, with mining -5.9%. S&P upgraded rand debt to BBB- on 27 Nov, Moody kept Ba2 positive, Fitch (BB) reviews on 11 Dec. SARB 7.25% (4-3 hold), next MPC 28 Jan. A Rio Times newsletter headline flagged a South African port outage that may hold up cargo (details not verified). I have no rand quote after early 4 Dec.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'Not Refreshed', flag: '⚠️', alert: 'NAIRA, CEDI, SHILLING, EGYPT POUND, OIL, EBOLA, ETHIOPIA, SENEGAL, DANGOTE. Naira last verified NFEM 1,353.97 (13 Nov; 1,394.12 on 24 Nov is single-source). Cedi 11.73 (18 Nov), shilling 129.96 (12 Nov), pound 54.15 (9 Nov). Ebola last verified Congo government 11,042 cases / 5,387 deaths (10 Nov). Tanzania November inflation (previous 4.2%) was due 8 Dec; result not in sources. Algeria defence ministry film accusing Moroccan border posts of complicity with traffickers (6 Dec, TSA) is a headline only.', severity: 'LOW', color: '#00c48c' },
   ],
 
   featuredSignal: {
-    title: 'FED 8-9 DEC (HIKE ~88% PRICED ON 4 DEC) — SA Q3 GDP +0.4%, MINING -5.9%, RAND ~17.55 — GAMBIA: BARROW THIRD TERM 39.3% — FITCH 11 DEC',
-    body: 'December 7, 2026. The Fed decides on 8-9 Dec with a 25bp hike about 88% priced as of 4 Dec; the dollar is the main driver of African FX. South Africa grew 0.4% in Q3 after a revised -0.1% in Q2, with mining down 5.9%, and the rand was about 17.55 early on 4 Dec; Fitch reviews on 11 Dec after S&P upgraded and Moody held. In The Gambia, Adama Barrow won a third term with 39.3% against 34% for Darboe, who conceded. Gold was about $3,748 on 4 Dec. I have no verified FX after early 4 Dec, and Ebola, Sudan, Ethiopia, oil and the naira, cedi, shilling and Egyptian pound were not refreshed. 24 days to 31 Dec.',
-    tag: 'DECEMBER 7 SIGNAL',
+    title: 'FED TOMORROW (HIKE ~88% PRICED ON 4 DEC) — DRC: FRN ADVANCES ON UVIRA, CONTACT GROUP DEMANDS RWANDA WITHDRAW — SUDAN BORDER BUILD-UP CLAIMS — US TROOPS/DJIBOUTI — FITCH 11 DEC',
+    body: 'December 8, 2026. The Fed decides on 9 Dec with a 25bp hike about 88% priced as of 4 Dec; the dollar is the main driver of African FX. In eastern Congo the Kabila-led FRN is advancing toward Uvira near Burundi border; the army accuses Rwanda of planning a Burundi attack, and the International Contact Group has called for Rwanda to withdraw and for the FRN to halt (no response from Rwanda or Kabila found). Egypt warns of a build-up on Sudan eastern border (army claims about 10,000 RSF fighters, unverified), and Trump tied US troops in Africa to a shutdown threat while Houthi advances put Djibouti base in range. Fitch reviews South Africa on 11 Dec. I have no verified FX after early 4 Dec; Ebola, Ethiopia, oil and the naira, cedi, shilling and pound were not refreshed. 23 days to 31 Dec.',
+    tag: 'DECEMBER 8 SIGNAL',
     color: '#f5a623',
     author: 'Lord Fiifi Quayle',
-    date: 'December 7, 2026',
+    date: 'December 8, 2026',
   },
 
   pressureMap: [
@@ -63,28 +63,28 @@ export const content = {
   ],
 
   whatMattersNow: [
-    { title: 'FED 8-9 DEC', body: 'The hike itself was largely priced; the guidance for 2027 is the swing factor for the dollar and for emerging-market currencies. Watch the dot plot and any language on the pace of hikes.', icon: '🏦' },
-    { title: 'SOUTH AFRICA: GROWTH BACK, MINING WEAK, FITCH 11 DEC', body: 'Q3 growth of 0.4% reversed Q2, but mining contracted 5.9%. A third agency action (Fitch) on 11 Dec would complete the sequence after S&P upgraded and Moody held. The rand tends to follow gold, platinum and the dollar more than ratings in the short run.', icon: '🇿🇦' },
-    { title: 'GAMBIA: THIRD TERM, PLURALITY WIN', body: 'Barrow won 39.3% with the opposition conceding. Watch the post-election handling of a broken term-limit pledge and the 2020 draft constitution debate.', icon: '🗳️' },
-    { title: 'WHAT IS STALE', body: 'All FX after early 4 Dec, oil, Ebola, Sudan, Ethiopia, Senegal, Dangote allotment, Moody and Fitch outcomes. Use the dates in each field.', icon: '⚠️' },
+    { title: 'FED 9 DEC', body: 'The hike was largely priced as of 4 Dec; the guidance for 2027 is the swing factor for the dollar and emerging-market currencies. Confirm current market pricing before quoting odds.', icon: '🏦' },
+    { title: 'DRC: UVIRA IS THE FLASHPOINT', body: 'The FRN advance toward Uvira, near the Burundi border, combined with Congo accusing Rwanda of planning an attack on Burundi (unverified) and Burundi denying fire into Congo, raises the risk of a regional spillover. The Contact Group statement puts diplomatic pressure on Rwanda and the FRN simultaneously.', icon: '🇨🇩' },
+    { title: 'SUDAN AND THE HORN', body: 'Egypt warns of a build-up on Sudan eastern border; the army claim of about 10,000 RSF fighters is unverified. Sudan and its neighbours exchange accusations of backing the RSF, which the neighbours deny.', icon: '🇸🇩' },
+    { title: 'WHAT IS STALE', body: 'All FX after early 4 Dec, oil, Ebola, Ethiopia, Senegal, Dangote allotment, Moody and Fitch outcomes. Use the dates in each field.', icon: '⚠️' },
   ],
 
   insight1: {
-    title: 'A BROAD DOLLAR MOVE, NOT AFRICAN NEWS, HAS DRIVEN FX FOR TWO MONTHS, SO THE FED MEETING IS THE KEY EVENT FOR THE TERMINAL',
-    body: 'Since early November the rand has gone from about 16.4 to 17.5-17.7, the naira reportedly weakened, and gold fell from about $4,000 to below $3,500 before recovering to about $3,750. The common factor is a stronger dollar on expectations of Fed hikes, not events inside Africa. South African domestic news was positive (S&P upgrade, return to growth) yet the rand weakened. A Fed decision that signals a quicker pace in 2027 would extend the pressure, while a softer tone could reverse part of it. Countries with managed or tightly supervised exchange rates (Kenya, Egypt) have moved less.',
-    conclusion: 'FOR THE NEXT WEEK, READ AFRICAN FX THROUGH THE DOLLAR AND THE FED RATHER THAN THROUGH LOCAL NEWS.',
+    title: 'THE UVIRA AXIS COMBINES THREE RISKS: AN ARMED CONGOLESE COALITION, A BORDER WITH BURUNDI AND A RWANDA DENIAL THAT HAS NOT YET BEEN TESTED',
+    body: 'The FRN, led by a former president, is pressing toward a town on the Burundi border. The Congolese army has framed this as part of a Rwandan plan to attack Burundi, a claim the Contact Group did not endorse in its statement, though it did demand that Rwanda stop supporting the FRN and withdraw. Rwanda and Kabila had not responded by the end of 7 Dec. With the US already having sanctioned Rwanda Ministry of Defence in October, diplomatic pressure is high, but the military dynamics on the ground (displacement near Uvira, Burundi denying incursions) are what to watch for in the next days.',
+    conclusion: 'WATCH THREE THINGS: WHETHER THE FRN REACHES UVIRA, WHETHER BURUNDI AND RWANDA ENGAGE DIRECTLY, AND WHETHER RWANDA RESPONDS TO THE CONTACT GROUP DEMAND.',
   },
 
   insight2: {
-    title: 'GAMBIA SHOWS A PATTERN: PLURALITY WINS, CONCEDED RESULTS AND BROKEN TERM-LIMIT PLEDGES CAN COEXIST WITH A CALM VOTE',
-    body: 'Barrow won with 39.3% of the vote, 5.3 points ahead of Darboe, in a seven-candidate race where the opposition was split. Darboe conceded and ECOWAS observers praised the calm. That is a positive sign for stability, but the low winning share, the abandoned pledge not to seek a third term and the migration pressure behind the vote point to a mandate that depends on opposition fragmentation. Nothing in my sources indicates unrest after the result.',
-    conclusion: 'A PEACEFUL VOTE AND A CONCEDED RESULT ARE POSITIVE; THE LOW VOTE SHARE AND THE BROKEN TERM-LIMIT PLEDGE ARE THE POLITICAL WEAKNESSES TO WATCH.',
+    title: 'WHEN COMMODITY AND CURRENCY FIELDS GO STALE, THE TERMINAL SHOULD SAY SO, SINCE HEADLINES CAN OUTPACE DATA FOR DAYS',
+    body: 'This update has fresh security and political headlines but no verified FX after early 4 Dec. The rand was about 17.55 then; the naira, cedi, shilling and pound are 1 to 4 weeks old. A risk model that computes scores from component estimates should not imply that FX components reflect the latest market. The practical fix is to timestamp each field and to automate pulls from central-bank sources (CBN NFEM, BoG interbank, CBK, CBE, SARB reference) before the daily file is built.',
+    conclusion: 'DATE-STAMP EVERY FX FIELD AND PULL CENTRAL-BANK RATES PROGRAMMATICALLY. UNTIL THEN, TREAT CARRIED VALUES AS STALE.',
   },
 
   brief: {
     week: '50',
-    title: 'MONDAY DECEMBER 7: FED 8-9 DEC, SA Q3 GDP +0.4%, GAMBIA BARROW THIRD TERM, FITCH 11 DEC, FX NOT REFRESHED AFTER 4 DEC',
-    body: 'The Fed decides on 8-9 Dec; a 25bp hike was about 88% priced on 4 Dec. South Africa grew 0.4% in Q3 (Q2 revised to -0.1%) with mining down 5.9%; the rand was about 17.55 early on 4 Dec; Fitch reviews on 11 Dec after S&P upgraded and Moody held. The Gambian IEC declared Barrow winner of a third term with 39.3% against 34% for Darboe, who conceded. Gold was about $3,748 on 4 Dec. No verified FX after early 4 Dec; naira, cedi, shilling, Egypt pound, oil, Ebola, Sudan and Ethiopia not refreshed. 24 days to 31 Dec.',
+    title: 'TUESDAY DECEMBER 8: FED TOMORROW, DRC FRN ADVANCE TOWARD UVIRA, SUDAN BORDER BUILD-UP CLAIMS, US TROOPS AND DJIBOUTI, FITCH 11 DEC',
+    body: 'The Fed decides on 9 Dec; a 25bp hike was about 88% priced on 4 Dec. In eastern Congo the Kabila-led FRN is advancing toward Uvira near the Burundi border; the army accuses Rwanda of planning a Burundi attack (unverified) and the International Contact Group demands the FRN halt and Rwanda withdraw. Egypt warns of a build-up on Sudan eastern border (army claims about 10,000 RSF fighters, unverified); Trump tied US troops in Africa to a shutdown threat and Houthi advances put the Djibouti base within range. Fitch reviews South Africa on 11 Dec. No verified FX after early 4 Dec; naira, cedi, shilling, pound, oil, Ebola and Ethiopia not refreshed. 23 days to 31 Dec.',
   },
 
   fxRates: {
@@ -105,14 +105,14 @@ export const content = {
   },
 
   signals: [
-    { time: '09:30:00', signal: 'FX (NO VERIFIED QUOTES AFTER EARLY 4 DEC). ZAR ~17.55 (early Fri 4 Dec, -1% ahead of US jobs data) | NGN 1,394.12 (24 Nov single source, UNVERIFIED; last NFEM 1,353.97 on 13 Nov) | STALE: GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
-    { time: '09:15:00', signal: 'FED 8-9 DEC. 25bp hike ~88% priced on 4 Dec (confirm current pricing). Dollar near multi-month highs through November. Gold ~$3,748 (4 Dec; below $3,500 earlier in late November). Oil not refreshed (last quotes $83-88).', detail: 'HIGH', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
-    { time: '09:00:00', signal: 'SOUTH AFRICA. Q3 GDP +0.4% q/q; Q2 revised -0.1%; mining -5.9% in Q3 (Stats SA, 2 Dec). S&P BBB- local / BB+ foreign (27 Nov); Moody Ba2 positive kept; Fitch BB reviews 11 Dec. SARB 7.25% (4-3 hold), next MPC 28 Jan; RMB expects +25bp.', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'ZAR' },
-    { time: '08:45:00', signal: 'GAMBIA (6 Dec). IEC: Barrow (NPP) 309,774 votes / 39.3%; Darboe (UDP) 272,222 / 34%; seven candidates; 1,146,474 registered; Darboe conceded; ECOWAS observers praised turnout and calm. Barrow in office since 2017; third term despite earlier pledge.', detail: 'LOW', type: 'INFO', tag: 'POLITICAL RISK', country: 'AFRICA' },
-    { time: '08:30:00', signal: 'NIGERIA. CBN MPR 23% (held 24 Nov); inflation 14.06% (Oct). Naira after 13 Nov unverified. Dangote allotment status not refreshed.', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'NGN' },
-    { time: '08:15:00', signal: 'GHANA/EGYPT/KENYA. Ghana: BoG 11% (cut 300bp 18 Nov), cedi 11.73 (18 Nov), CPI 5.5%. Egypt: CBE 17 Dec; pound 54.15 (9 Nov). Kenya: shilling 129.96 (12 Nov); CPI 7.3% (Oct).', detail: 'LOW', type: 'INFO', tag: 'MACRO SIGNAL', country: 'GHS' },
-    { time: '08:00:00', signal: 'NOT REFRESHED THIS CYCLE: Ebola (last Congo govt 11,042 cases / 5,387 deaths on 10 Nov), Sudan, Ethiopia, Senegal, Dangote allotment, oil, all FX after 4 Dec. Unverified headlines: boat capsizing off Mauritania ~224 dead; Swiss court raising Ousman Sonko sentence to life.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
-    { time: '07:45:00', signal: 'SOURCE NOTES: Fed odds from 4 Dec reporting. Rand level approximate and time-stamped. Naira 1,394.12 single-source. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '09:30:00', signal: 'FX (NO VERIFIED QUOTES AFTER EARLY 4 DEC). ZAR ~17.55 (early Fri 4 Dec) | NGN 1,394.12 (24 Nov single source, UNVERIFIED; last NFEM 1,353.97 on 13 Nov) | STALE: GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
+    { time: '09:15:00', signal: 'FED 9 DEC. 25bp hike ~88% priced on 4 Dec (confirm current pricing). Gold ~$3,748 (4 Dec). Oil not refreshed (last quotes $83-88).', detail: 'HIGH', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '09:00:00', signal: 'DRC (7 Dec). Congo army (Reporter.cd): FRN breaking ceasefire, killing civilians, new displacement near Uvira; Rwanda plans Burundi attack (claim untested). Contact Group (France chair; US, UK, EU, Belgium, Canada): FRN stop advance to Uvira; Rwanda cease military support and withdraw; no military solution. Burundi army denies firing into Congo. Rwanda and Kabila no response found.', detail: 'HIGH', type: 'ALERT', tag: 'SECURITY RISK', country: 'AFRICA' },
+    { time: '08:45:00', signal: 'SUDAN/HORN (7 Dec). Cairo warns of build-up on eastern border (Gedaref); army claims ~10,000 RSF fighters, unverified. Burhan told RSF to lay down arms. Sudan accuses neighbours of backing RSF; they deny; Ethiopia rejected Blue Nile offensive accusation. US: Trump ties troops abroad to shutdown threat (no country named); Djibouti base within Houthi range per report; Pentagon posture review postponed.', detail: 'HIGH', type: 'ALERT', tag: 'SECURITY RISK', country: 'AFRICA' },
+    { time: '08:30:00', signal: 'SOUTH AFRICA. Q3 GDP +0.4% q/q, Q2 revised -0.1%, mining -5.9%. S&P BBB- local / BB+ foreign (27 Nov); Moody Ba2 positive; Fitch BB review 11 Dec. SARB 7.25%, next MPC 28 Jan. Port outage headline (details unverified).', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'ZAR' },
+    { time: '08:15:00', signal: 'OTHER. Tanzania November inflation due 8 Dec (previous 4.2%), result not in sources. Gambia: Barrow third term (6 Dec, 39.3% vs Darboe 34%). Algeria defence ministry film accusing Moroccan posts of complicity with traffickers (6 Dec, TSA).', detail: 'LOW', type: 'INFO', tag: 'GEOPOLITICAL', country: 'AFRICA' },
+    { time: '08:00:00', signal: 'NOT REFRESHED THIS CYCLE: Ebola (last Congo govt 11,042 cases / 5,387 deaths on 10 Nov), Ethiopia, Senegal, Dangote allotment, oil, naira after 13 Nov, all FX after 4 Dec.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '07:45:00', signal: 'SOURCE NOTES: Force-size and attack-plan claims are unverified. Fed odds from 4 Dec. Rand level approximate and time-stamped. Naira 1,394.12 single-source. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
   ],
 
   heatMap,
@@ -129,13 +129,13 @@ export const content = {
   ],
 
   elections: [
-    { country: 'United States', flag: '🇺🇸', date: 'Fed 8-9 Dec — Hike Priced', type: 'Central Bank', risk: 'HIGH', note: 'A 25bp hike about 88% priced on 4 Dec. Guidance on 2027 is the swing factor.', color: '#ff3b3b' },
+    { country: 'United States', flag: '🇺🇸', date: 'Fed 9 Dec — Hike Priced', type: 'Central Bank', risk: 'HIGH', note: 'A 25bp hike about 88% priced on 4 Dec. Guidance on 2027 is the swing factor.', color: '#ff3b3b' },
+    { country: 'DRC / Burundi / Rwanda', flag: '🇨🇩', date: 'FRN Advance On Uvira', type: 'Conflict', risk: 'CRITICAL', note: 'Contact Group demands FRN halt and Rwanda withdraw. Burundi denies incursions. Rwanda no response found.', color: '#ff3b3b' },
     { country: 'South Africa', flag: '🇿🇦', date: '11 Dec Fitch — 28 Jan SARB', type: 'Ratings / Growth', risk: 'MEDIUM', note: 'Q3 GDP +0.4%, mining -5.9%. S&P upgraded, Moody held.', color: '#f5a623' },
-    { country: 'Gambia', flag: '🇬🇲', date: 'Barrow Third Term (6 Dec)', type: 'Presidential Election', risk: 'LOW', note: '39.3% vs 34%; Darboe conceded; ECOWAS observers praised calm.', color: '#00c48c' },
+    { country: 'Sudan / Egypt / Ethiopia', flag: '🇸🇩', date: 'Gedaref Border Build-Up Claims', type: 'Conflict', risk: 'HIGH', note: 'Army claim of ~10,000 RSF fighters unverified.', color: '#ff3b3b' },
     { country: 'Egypt', flag: '🇪🇬', date: 'CBE 17 Dec', type: 'Central Bank', risk: 'LOW', note: 'Pound last verified 54.15 (9 Nov).', color: '#00c48c' },
-    { country: 'Nigeria', flag: '🇳🇬', date: 'CBN Held 23% (24 Nov)', type: 'Central Bank / Politics', risk: 'MEDIUM', note: 'Election spending risk. Naira unverified.', color: '#f5a623' },
+    { country: 'Gambia', flag: '🇬🇲', date: 'Barrow Third Term (6 Dec)', type: 'Presidential Election', risk: 'LOW', note: '39.3% vs 34%; Darboe conceded.', color: '#00c48c' },
     { country: 'Ebola Response', flag: '🦠', date: 'Status Not Refreshed', type: 'Public Health', risk: 'CRITICAL', note: 'Last: Congo govt 11,042 cases / 5,387 deaths (10 Nov).', color: '#ff3b3b' },
-    { country: 'Ethiopia', flag: '🇪🇹', date: 'Status Not Refreshed', type: 'Conflict', risk: 'CRITICAL', note: 'Last: drone strikes 25+ civilians 29-30 Oct.', color: '#ff3b3b' },
   ],
 
   debtMaturities: [
@@ -154,15 +154,15 @@ export const content = {
     { country: 'Angola', flag: '🇦🇴', primary: 'Oil', exposure: 'VERY HIGH', gdpShare: '45%', revenueShare: '80%', price2026: 'Last $83-88', fiscalBreakeven: '$78/bbl (est.)', breakevenNote: 'NEAR EST. BREAKEVEN — STALE PRICE', trend: '↓', risk: 'MEDIUM' },
     { country: 'Ghana', flag: '🇬🇭', primary: 'Gold/Oil/Cocoa', exposure: 'MEDIUM', gdpShare: '15%', revenueShare: '35%', price2026: '~$3,748/oz (4 Dec)', fiscalBreakeven: '$1,800/oz (est.)', breakevenNote: 'GOLD WELL ABOVE EST. BREAKEVEN BUT FAR BELOW JAN RECORD', trend: '↔️', risk: 'MEDIUM' },
     { country: 'Zambia', flag: '🇿🇲', primary: 'Copper', exposure: 'VERY HIGH', gdpShare: '12%', revenueShare: '70%', price2026: '~$12,950/t (26 Oct, stale)', fiscalBreakeven: '$5.50/lb (est.)', breakevenNote: 'COPPER NOT RE-CHECKED SINCE 26 OCT', trend: '→', risk: 'MEDIUM' },
-    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,748/oz (4 Dec)', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'MINING -5.9% IN Q3 — RAND ~17.55', trend: '↓', risk: 'MEDIUM' },
-    { country: 'DRC', flag: '🇨🇩', primary: 'Cobalt/Copper/Gold', exposure: 'VERY HIGH', gdpShare: '35%', revenueShare: '70%', price2026: 'Cobalt not re-checked', fiscalBreakeven: 'N/A', breakevenNote: 'EBOLA STATUS NOT REFRESHED (LAST 5,387 DEAD, 10 NOV)', trend: '↓', risk: 'CRITICAL' },
+    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,748/oz (4 Dec)', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'MINING -5.9% IN Q3 — RAND ~17.55 (4 DEC)', trend: '↓', risk: 'MEDIUM' },
+    { country: 'DRC', flag: '🇨🇩', primary: 'Cobalt/Copper/Gold', exposure: 'VERY HIGH', gdpShare: '35%', revenueShare: '70%', price2026: 'Cobalt not re-checked', fiscalBreakeven: 'N/A', breakevenNote: 'FRN ADVANCE ON UVIRA — EBOLA STATUS NOT REFRESHED', trend: '↓', risk: 'CRITICAL' },
     { country: 'Egypt', flag: '🇪🇬', primary: 'Gas/Suez/Tourism', exposure: 'MEDIUM', gdpShare: '12%', revenueShare: '35%', price2026: 'EGP 54.15 (9 Nov, stale)', fiscalBreakeven: 'N/A', breakevenNote: 'POUND LEVEL NOT VERIFIED SINCE 9 NOV', trend: '→', risk: 'MEDIUM' },
   ],
 
   riskTable: [
-    { country: 'SUDAN', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'STATUS NOT REFRESHED THIS CYCLE', color: '#ff3b3b' },
-    { country: 'DRC', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'EBOLA LAST 5,387 DEAD (10 NOV) — NOT REFRESHED', color: '#ff3b3b' },
-    { country: 'ETHIOPIA', cds: 550, delta: '+98', bond: '-5.4pts', fx: '-0.9%', signal: 'STATUS NOT REFRESHED — DRONE WAR', color: '#ff3b3b' },
+    { country: 'DRC', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'FRN ADVANCE ON UVIRA — CONTACT GROUP DEMANDS RWANDA WITHDRAW', color: '#ff3b3b' },
+    { country: 'SUDAN', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'EGYPT BORDER BUILD-UP WARNING — RSF CLAIMS UNVERIFIED', color: '#ff3b3b' },
+    { country: 'ETHIOPIA', cds: 550, delta: '+98', bond: '-5.4pts', fx: '-0.9%', signal: 'STATUS NOT REFRESHED — SUDAN ACCUSATIONS DENIED', color: '#ff3b3b' },
     { country: 'SOUTH AFRICA', cds: 185, delta: '+18', bond: '+0.8pts', fx: '-7.0%', signal: 'Q3 GDP +0.4% — RAND ~17.55 (4 DEC) — FITCH 11 DEC', color: '#f5a623' },
     { country: 'NIGERIA', cds: 350, delta: '+20', bond: '-1.0pts', fx: '-2.9%', signal: 'CBN HOLD 23% — NAIRA UNVERIFIED (1,394 SINGLE SOURCE)', color: '#f5a623' },
     { country: 'KENYA', cds: 205, delta: '+35', bond: '-1.9pts', fx: '0.0%', signal: 'SHILLING FLAT 129.96 (12 NOV) — CPI 7.3%', color: '#f5a623' },
