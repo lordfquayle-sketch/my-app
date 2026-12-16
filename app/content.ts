@@ -23,10 +23,10 @@ export const content = {
   riskStatus: 'ELEVATED',
 
   riskMonitor: {
-    updated: 'December 15, 2026 (Monday; ZAR = Fri 11 Dec close; NO verified other African FX after 4 Dec; Fitch 11 Dec outcome NOT confirmed; Ebola, Ethiopia, oil NOT refreshed)',
+    updated: 'December 16, 2026 (Wednesday; SA markets closed for Day of Reconciliation; ZAR = Fri 11 Dec close; NO verified other African FX after 4 Dec; Fitch 11 Dec outcome NOT confirmed; Ebola, Ethiopia, oil NOT refreshed)',
     overallScore: riskIndexValue,
     trend: 'STABLE',
-    drivers: ['Fitch Verdict On South Africa Due 11 Dec: Outcome Still Not Confirmed In My Sources (Expected: BB Stable) — Coalition Formation Uncertainty Cited By Econometrix', 'Rand Ended The Week To 11 Dec At R17.45 (Open R17.42, Best R17.34, Wednesday Low R17.64 With Wall Street) — SA Retail Sales +2.1% y/y', 'This Week: SA November CPI Due 16 Dec (Markets Closed That Day For The Day Of Reconciliation), Egypt CBE 17 Dec', 'Fed Hiked To 4.00-4.25% On 9 Dec, Two More Seen In 2027; DRC FRN/Uvira Last Verified 7-8 Dec; All Other African FX Stale'],
+    drivers: ['South Africa November CPI 5.4% (Published 15 Dec; Oct 5.2%), Core 4.3% Above Forecasts, Highest Headline Since Feb 2024 — Fuel Inflation 45.2% y/y; December Petrol Cut Of R3.52/l Expected To Pull Inflation Below 5%', 'Fitch Verdict On South Africa (Due 11 Dec) Still Not Confirmed In My Sources — BB Stable Was The Expectation; SA Markets Closed Today', 'Egypt CBE Decides 17 Dec; SARB Next Meets 28 Jan (CPI Rise And Core Beat Raise Hike Risk, RMB Expected +25bp)', 'Fed Hiked To 4.00-4.25% On 9 Dec, Two More Seen In 2027; DRC FRN/Uvira Last Verified 7-8 Dec; All Other African FX Stale'],
     regions: [
       { region: 'East Africa', score: 96, trend: '→', color: '#ff3b3b' },
       { region: 'West Africa', score: 78, trend: '→', color: '#f5a623' },
@@ -37,20 +37,20 @@ export const content = {
   },
 
   sovereignAlerts: [
-    { country: 'South Africa', flag: '🇿🇦', alert: 'FITCH OUTCOME STILL UNCONFIRMED; RAND R17.45 AT FRIDAY CLOSE. Fitch (BB, stable since its June upgrade) was due to deliver its verdict on Friday 11 Dec. A weekly note written after the decision date still said "we are still waiting", and SABC (10 Dec) and JNN (14 Dec) quote an economist expecting South Africa to keep BB with a stable outlook, citing political uncertainty after local-government coalitions. Treat BB stable as an expectation, not a confirmed result. Rand week (Bezt Forex): opened Monday R17.42, touched R17.34 (best), closed Friday R17.45 (3.2c / 0.2% weaker on the week); retail sales rose 2.1% y/y on Wednesday, but the rand fell to R17.54 and about R17.64 late that day as Wall Street slid. Ahead: November CPI due 16 Dec (markets closed that day for the Day of Reconciliation) and SARB 28 Jan. S&P is BBB- local / BB+ foreign; Moody Ba2 positive.', severity: 'MEDIUM', color: '#f5a623' },
-    { country: 'Egypt', flag: '🇪🇬', alert: 'CBE MEETS 17 DEC; POUND LAST VERIFIED 54.15 (9 NOV). October inflation was 12.7% urban / 12.0% headline with core 13.1% (Nov 10 release), and the CBE hiked 100bp on 29 Oct. S&P has expected a hold on 17 Dec. No verified pound quote since 9 Nov.', severity: 'LOW', color: '#00c48c' },
-    { country: 'United States / Fed', flag: '🏦', alert: 'FED HIKED TO 4.00-4.25% ON 9 DEC; AT LEAST TWO MORE SEEN IN 2027. The dollar spiked and round-tripped on the day; Wall Street stumbled midweek and dragged the rand. A hawkish 2027 path keeps the dollar supported for African currencies.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'South Africa', flag: '🇿🇦', alert: 'NOVEMBER CPI 5.4%, CORE 4.3% ABOVE FORECASTS; FITCH OUTCOME STILL UNCONFIRMED. Stats SA (Tuesday 15 Dec): annual CPI rose to 5.4% from 5.2% in October, matching forecasts; core 4.3% beat expectations; month-on-month +0.1%. It is the fourth consecutive monthly rise and the highest since February 2024 (5.6%). Drivers: transport +15.6% y/y; fuel inflation 45.2%, a 52-month high (petrol +43.2%, diesel +57.5%) even though fuel prices fell 0.6% m/m; long-distance bus fares +11.9% m/m; hotels +7.3% m/m. Food inflation eased to 1.3% (cereals in deflation for ten months, meat -0.1%). BER fourth-quarter survey: 2026 average CPI 4.5%. Outlook: a R3.52/l petrol cut is expected to bring December inflation below 5%, with about 3.0% possible by end-Q2 2027. SARB is at 7.25% (held 4-3 on 19 Nov), next MPC 28 Jan; the core beat and a fourth rise keep hike risk alive (RMB had pencilled +25bp). Fitch (BB, stable since June) was due to deliver its verdict on 11 Dec; I could not confirm it, so BB stable stays an expectation. Rand last verified R17.45 (11 Dec close, range R17.34-R17.64). SA markets are closed today.', severity: 'MEDIUM', color: '#f5a623' },
+    { country: 'Egypt', flag: '🇪🇬', alert: 'CBE DECIDES 17 DEC; POUND LAST VERIFIED 54.15 (9 NOV). October urban inflation 12.7% (headline 12.0%), core 13.1%; the CBE hiked 100bp on 29 Oct; S&P expected a hold on 17 Dec. No verified pound quote since 9 Nov.', severity: 'LOW', color: '#00c48c' },
+    { country: 'United States / Fed', flag: '🏦', alert: 'FED HIKED TO 4.00-4.25% ON 9 DEC; AT LEAST TWO MORE SEEN IN 2027. The dollar spiked and round-tripped on the day. The hawkish 2027 path keeps US yields high for frontier currencies.', severity: 'MEDIUM', color: '#f5a623' },
     { country: 'DRC / Great Lakes', flag: '🇨🇩', alert: 'FRN ADVANCE TOWARD UVIRA (LAST VERIFIED 7-8 DEC). Army accuses the Kabila-led FRN of breaking the ceasefire and Rwanda of planning a Burundi attack (untested); the Contact Group demands the FRN halt and Rwanda withdraw; Burundi denies firing into Congo. No newer verified update this cycle.', severity: 'CRITICAL', color: '#ff3b3b' },
     { country: 'Not Refreshed', flag: '⚠️', alert: 'AFRICAN FX (EXCEPT ZAR), OIL, EBOLA, SUDAN, ETHIOPIA, SENEGAL, NIGERIA, DANGOTE. Naira last verified NFEM 1,353.97 (13 Nov; 1,394.12 on 24 Nov is single-source). Cedi 11.73 (18 Nov), shilling 129.96 (12 Nov), pound 54.15 (9 Nov). Ebola last verified Congo government 11,042 cases / 5,387 deaths (10 Nov). Oil last quotes $83-88 (24-27 Nov). Gold last ~$3,748 (4 Dec). Treat these fields as stale.', severity: 'LOW', color: '#00c48c' },
   ],
 
   featuredSignal: {
-    title: 'FITCH SOUTH AFRICA OUTCOME STILL UNCONFIRMED (BB STABLE EXPECTED) — RAND R17.45 ON 11 DEC — SA CPI 16 DEC — EGYPT CBE 17 DEC — FED PATH HAWKISH — AFRICAN FX STALE',
-    body: 'December 15, 2026 (Monday). Fitch was due to deliver its South Africa verdict on 11 Dec; I could not confirm it. Pre-decision commentary expected BB with a stable outlook, with coalition uncertainty after local elections as the stated risk. The rand ended the week to 11 Dec at R17.45 (opened R17.42, best R17.34, late Wednesday low about R17.64 as Wall Street fell), and retail sales rose 2.1% y/y. This week: South African November CPI on 16 Dec (markets closed for the Day of Reconciliation) and the Egypt CBE on 17 Dec. The Fed hiked on 9 Dec and officials see two or more further hikes in 2027. No other African FX is verified after 4 Dec, and oil, Ebola, Sudan and Ethiopia are stale. 16 days to 31 Dec.',
-    tag: 'DECEMBER 15 SIGNAL',
+    title: 'SA NOVEMBER CPI 5.4%, CORE 4.3% ABOVE FORECASTS, HIGHEST SINCE FEB 2024 — FITCH OUTCOME STILL UNCONFIRMED — EGYPT CBE TOMORROW — AFRICAN FX STALE',
+    body: 'December 16, 2026 (Wednesday; South African markets closed for the Day of Reconciliation). Stats SA published November CPI on 15 Dec: 5.4% (October 5.2%), the fourth monthly rise and highest since February 2024; core came in at 4.3%, above forecasts; fuel inflation was 45.2% and transport 15.6%, while food eased to 1.3%. A R3.52/l petrol cut is expected to bring December inflation below 5%. Fitch was due to deliver its South Africa verdict on 11 Dec and I cannot confirm it (BB stable expected). The rand was last verified at R17.45 (11 Dec). Egypt CBE decides tomorrow. No other African FX is verified after 4 Dec; oil, Ebola, Sudan and Ethiopia are stale. 15 days to 31 Dec.',
+    tag: 'DECEMBER 16 SIGNAL',
     color: '#f5a623',
     author: 'Lord Fiifi Quayle',
-    date: 'December 15, 2026',
+    date: 'December 16, 2026',
   },
 
   pressureMap: [
@@ -63,28 +63,28 @@ export const content = {
   ],
 
   whatMattersNow: [
-    { title: 'THIS WEEK: SA CPI 16 DEC, EGYPT CBE 17 DEC', body: 'South African November CPI is due 16 Dec; the JSE and the currency market are closed that day for the Day of Reconciliation, so the first market reaction comes Thursday. Egypt CBE decides on 17 Dec after its October hike and a fall in inflation.', icon: '🗓️' },
-    { title: 'FITCH: CONFIRM THE OUTCOME', body: 'The decision was due 11 Dec. Until the Fitch release or Treasury statement is read, show the rating as "BB stable (expected, unconfirmed)".', icon: '🇿🇦' },
-    { title: 'RAND LEVELS', body: 'Weekly range R17.34 to R17.64; Friday close R17.45. R17.32 and R17.00 are the reversal levels flagged earlier by Investec.', icon: '💱' },
+    { title: 'SOUTH AFRICA: CPI 5.4%, CORE 4.3%, SARB 28 JAN', body: 'Headline matched forecasts but core beat them, and headline is at a near three-year high even though month-on-month prices rose only 0.1%. The petrol cut due in December should lower the headline, which makes the January MPC finely balanced between a pause and RMB expected +25bp. Watch the December CPI in January.', icon: '🇿🇦' },
+    { title: 'FITCH: CONFIRM THE OUTCOME', body: 'The decision was due 11 Dec. Until the Fitch release or a Treasury statement is read, show the rating as "BB stable (expected, unconfirmed)".', icon: '🏦' },
+    { title: 'EGYPT CBE 17 DEC', body: 'First decision since the 29 Oct hike; inflation is easing (urban 12.7%, core 13.1% in October). S&P expected a hold.', icon: '🇪🇬' },
     { title: 'WHAT IS STALE', body: 'All African FX except ZAR (after 4 Dec), oil, Ebola, Sudan, Ethiopia, Senegal, Dangote, DRC after 8 Dec, Fitch outcome.', icon: '⚠️' },
   ],
 
   insight1: {
-    title: 'THE RAND CLOSED THE WEEK ESSENTIALLY UNCHANGED (+0.2%) BUT TRADED A 30-CENT RANGE, DRIVEN BY WALL STREET RATHER THAN DOMESTIC DATA',
-    body: 'On Wednesday South African retail sales beat (+2.1% y/y) and the rand firmed to R17.36 in the morning, then reversed to R17.54 and about R17.64 into the evening as US equities fell. That pattern is the same as in November: domestic prints have small, short-lived effects and US risk sentiment dominates. Combined with a hawkish Fed path, the base case is range trading around R17.3-R17.7 absent a break in US yields or a strong move in gold and platinum.',
-    conclusion: 'EXPECT THE RAND TO KEEP FOLLOWING US RISK APPETITE. THE R17.64 INTRADAY HIGH AND R17.34 LOW SET THE RECENT RANGE.',
+    title: 'SOUTH AFRICA INFLATION IS A BASE-EFFECT AND FUEL STORY: 0.1% A MONTH BUT 5.4% A YEAR, WITH A BIG PETROL CUT ALREADY DUE',
+    body: 'November prices rose only 0.1% month-on-month and fuel prices fell 0.6%, yet the annual rate rose because November 2025 had a 0.1% fall. Annual fuel inflation is 45.2% because petrol and diesel were far cheaper a year ago. A scheduled R3.52 per litre petrol cut should lower December inflation below 5%, and economists expect it to approach 3% by the end of Q2 2027 as the fuel spike drops out of the annual comparison. The caution is core inflation of 4.3%, which beat forecasts and is closest to the SARB target, plus the November jumps in bus fares and hotels. That is the reason a rate hike on 28 Jan is not ruled out.',
+    conclusion: 'HEADLINE INFLATION IS LIKELY TO FALL ON BASE EFFECTS AND THE PETROL CUT. CORE (4.3%) IS THE FIGURE TO WATCH FOR THE SARB.',
   },
 
   insight2: {
-    title: 'UNCONFIRMED EVENTS ARE A RECURRING FAILURE MODE: FOUR MAJOR ITEMS (FITCH, NAIRA, OIL, EBOLA) HAVE BEEN CARRIED UNVERIFIED FOR WEEKS',
-    body: 'The Fitch decision, the naira after 13 Nov, oil prices after 27 Nov and the Ebola count after 10 Nov are all carried forward in this file. Each is labelled stale, but a reader skimming the dashboard could miss that. A better design is a status chip per tile (VERIFIED, STALE, UNCONFIRMED) and a rule that anything older than five days drops out of the headline score. That would also make the computed risk score less dependent on estimated components.',
-    conclusion: 'ADD VERIFIED/STALE/UNCONFIRMED CHIPS AND AGE-OUT RULES, SO OLD NUMBERS CANNOT PASS AS CURRENT.',
+    title: 'I MISDATED A RELEASE THIS WEEK, WHICH IS A REMINDER TO VERIFY EVENT DATES AGAINST THE ISSUER, NOT A PREVIEW',
+    body: 'The Dec 15 file said SA CPI was due on Dec 16 because a weekly preview said so; Stats SA published it on Dec 15. The terminal should store the publication date from the source with each data point and flag any scheduled event whose date has passed without a result. A simple "scheduled / released / unconfirmed" status for each calendar item would have caught both this and the Fitch gap.',
+    conclusion: 'STORE SOURCE DATES AND SHOW EVENT STATUS (SCHEDULED, RELEASED, UNCONFIRMED). KEEP PENDING ITEMS VISIBLY PENDING.',
   },
 
   brief: {
     week: '51',
-    title: 'MONDAY DECEMBER 15: FITCH SA OUTCOME STILL UNCONFIRMED, RAND R17.45 (11 DEC), SA CPI 16 DEC, EGYPT CBE 17 DEC, FED PATH HAWKISH',
-    body: 'Fitch was due to deliver its South Africa verdict on 11 Dec; I could not confirm it (BB stable expected, coalition uncertainty cited). The rand ended the week to 11 Dec at R17.45 after trading R17.34-R17.64; retail sales rose 2.1% y/y. This week: SA November CPI on 16 Dec (markets closed for the Day of Reconciliation) and Egypt CBE on 17 Dec. The Fed hiked to 4.00-4.25% on 9 Dec and sees two or more further hikes in 2027. DRC FRN advance toward Uvira last verified 7-8 Dec. No other African FX verified after 4 Dec; oil, Ebola, Sudan, Ethiopia and Dangote not refreshed. 16 days to 31 Dec.',
+    title: 'WEDNESDAY DECEMBER 16: SA NOVEMBER CPI 5.4% (CORE 4.3%), FITCH OUTCOME UNCONFIRMED, EGYPT CBE TOMORROW, AFRICAN FX STALE',
+    body: 'Stats SA published November CPI on 15 Dec: 5.4% (from 5.2%), core 4.3% above forecasts, fuel inflation 45.2%, transport 15.6%, food 1.3%; a R3.52/l petrol cut is expected to take December below 5%. Fitch was due to decide on South Africa on 11 Dec; I cannot confirm the result. The rand was last verified at R17.45 (11 Dec); SA markets are closed today. Egypt CBE decides 17 Dec; SARB 28 Jan. The Fed hiked to 4.00-4.25% on 9 Dec. No other African FX verified after 4 Dec; oil, Ebola, Sudan, Ethiopia and Dangote not refreshed. 15 days to 31 Dec.',
   },
 
   fxRates: {
@@ -105,14 +105,14 @@ export const content = {
   },
 
   signals: [
-    { time: '09:30:00', signal: 'FX. ZAR R17.45 (Fri 11 Dec night close; week R17.42 open, R17.34 best, R17.64 late Wed) | NGN 1,394.12 (24 Nov single source, UNVERIFIED; last NFEM 1,353.97 on 13 Nov) | STALE (NO VERIFIED QUOTES AFTER 4 DEC): GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
-    { time: '09:15:00', signal: 'FITCH SOUTH AFRICA. Verdict due Fri 11 Dec; outcome NOT confirmed in sources. Pre-decision expectation (SABC 10 Dec, JNN 14 Dec): retain BB, stable outlook; risk cited: political uncertainty after local coalition formation. S&P BBB- local / BB+ foreign (27 Nov); Moody Ba2 positive.', detail: 'HIGH', type: 'ALERT', tag: 'MACRO SIGNAL', country: 'ZAR' },
-    { time: '09:00:00', signal: 'SOUTH AFRICA DATA/CALENDAR. Retail sales +2.1% y/y (Oct, released Wed 9 Dec). November CPI due this week; SA markets closed Wed 16 Dec (Day of Reconciliation). SARB next 28 Jan. 31,000 domestic worker jobs lost (Q3).', detail: 'MEDIUM', type: 'INFO', tag: 'MACRO SIGNAL', country: 'ZAR' },
-    { time: '08:45:00', signal: 'FED (9 Dec). 25bp hike to 4.00-4.25%; 17 of 18 see at least two more in 2027. Wall Street stumbled mid-week; rand tracked it.', detail: 'MEDIUM', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '09:30:00', signal: 'FX. ZAR R17.45 (Fri 11 Dec close; SA markets closed 16 Dec) | NGN 1,394.12 (24 Nov single source, UNVERIFIED; last NFEM 1,353.97 on 13 Nov) | STALE (NO VERIFIED QUOTES AFTER 4 DEC): GHS 11.73 (18 Nov), KES 129.96 (12 Nov), EGP 54.15 (9 Nov), ZMW 20.57 (29 Oct), UGX ~4,205 (22 Oct), XOF/XAF ~587.4, TZS 2,640, ETB ~161 | MAD, AOA, MZN unverified.', detail: 'MEDIUM', type: 'INFO', tag: 'FX UPDATE', country: 'AFRICA' },
+    { time: '09:15:00', signal: 'SA CPI (Stats SA, 15 Dec). Headline 5.4% (Oct 5.2%; forecast 5.4%); core 4.3% (above forecast); m/m +0.1%; highest since Feb 2024; fourth straight rise. Fuel 45.2% y/y (-0.6% m/m); transport 15.6%; food 1.3%; long-distance bus fares +11.9% m/m; hotels +7.3% m/m. Petrol cut R3.52/l expected to take December below 5%; ~3.0% possible by end-Q2 2027. BER Q4 survey: 2026 average CPI 4.5%.', detail: 'HIGH', type: 'ALERT', tag: 'MACRO SIGNAL', country: 'ZAR' },
+    { time: '09:00:00', signal: 'FITCH SOUTH AFRICA. Verdict due Fri 11 Dec; outcome NOT confirmed in sources. Pre-decision expectation: retain BB stable; political uncertainty after local coalition formation cited. S&P BBB- local / BB+ foreign (27 Nov); Moody Ba2 positive.', detail: 'HIGH', type: 'ALERT', tag: 'MACRO SIGNAL', country: 'ZAR' },
+    { time: '08:45:00', signal: 'FED (9 Dec). 25bp hike to 4.00-4.25%; 17 of 18 see at least two more in 2027. SARB 7.25% (4-3 hold on 19 Nov), next MPC 28 Jan; RMB had expected +25bp.', detail: 'MEDIUM', type: 'ALERT', tag: 'MARKET FLOW', country: 'AFRICA' },
     { time: '08:30:00', signal: 'EGYPT. CBE meets 17 Dec. Oct urban inflation 12.7%, core 13.1%; CBE +100bp on 29 Oct; pound last verified 54.15 (9 Nov).', detail: 'LOW', type: 'INFO', tag: 'MACRO SIGNAL', country: 'EGP' },
     { time: '08:15:00', signal: 'DRC (last verified 7-8 Dec). FRN advancing toward Uvira near Burundi; army accuses Rwanda of planning a Burundi attack (untested); Contact Group demands FRN halt and Rwanda withdraw; Burundi denies firing into Congo.', detail: 'HIGH', type: 'ALERT', tag: 'SECURITY RISK', country: 'AFRICA' },
     { time: '08:00:00', signal: 'NOT REFRESHED THIS CYCLE: Ebola (last Congo govt 11,042 cases / 5,387 deaths on 10 Nov), Sudan, Ethiopia, Senegal, Dangote allotment, oil (last $83-88), gold after 4 Dec (~$3,748), Nigeria, all African FX except ZAR after 4 Dec.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
-    { time: '07:45:00', signal: 'SOURCE NOTES: Rand week data from Bezt Forex (7-11 Dec) with explicit statement that Fitch was still pending at time of writing. Naira 1,394.12 single-source. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
+    { time: '07:45:00', signal: 'SOURCE NOTES: CPI details from Stats SA release page and Rio Times, EWN, Africa Insider (15 Dec). Fitch outcome not confirmed. Naira 1,394.12 single-source. Several search results from other years were ignored. Scores are computed from editorial component estimates; weights are proposals.', detail: 'LOW', type: 'INFO', tag: 'MARKET FLOW', country: 'AFRICA' },
   ],
 
   heatMap,
@@ -129,9 +129,9 @@ export const content = {
   ],
 
   elections: [
-    { country: 'South Africa', flag: '🇿🇦', date: '16 Dec CPI (Markets Closed) — 28 Jan SARB', type: 'Ratings / Data', risk: 'MEDIUM', note: 'Fitch outcome unconfirmed (BB stable expected). Rand R17.45 (11 Dec).', color: '#f5a623' },
+    { country: 'South Africa', flag: '🇿🇦', date: 'CPI Published 15 Dec (5.4%) — SARB 28 Jan', type: 'Ratings / Data', risk: 'MEDIUM', note: 'Fitch outcome unconfirmed (BB stable expected). Core 4.3% above forecasts. Rand R17.45 (11 Dec).', color: '#f5a623' },
     { country: 'Egypt', flag: '🇪🇬', date: 'CBE 17 Dec', type: 'Central Bank', risk: 'LOW', note: 'Inflation easing; pound last verified 54.15 (9 Nov).', color: '#00c48c' },
-    { country: 'United States', flag: '🇺🇸', date: 'Fed Hiked 9 Dec — Two More Seen In 2027', type: 'Central Bank', risk: 'HIGH', note: 'Rates 4.00-4.25%. Wall Street weakness dragged the rand mid-week.', color: '#ff3b3b' },
+    { country: 'United States', flag: '🇺🇸', date: 'Fed Hiked 9 Dec — Two More Seen In 2027', type: 'Central Bank', risk: 'HIGH', note: 'Rates 4.00-4.25%.', color: '#ff3b3b' },
     { country: 'DRC / Burundi / Rwanda', flag: '🇨🇩', date: 'FRN Advance On Uvira (7-8 Dec)', type: 'Conflict', risk: 'CRITICAL', note: 'Contact Group demands FRN halt and Rwanda withdraw.', color: '#ff3b3b' },
     { country: 'Nigeria', flag: '🇳🇬', date: 'CBN Held 23% (24 Nov)', type: 'Central Bank / Politics', risk: 'MEDIUM', note: 'Naira unverified.', color: '#f5a623' },
     { country: 'Ebola Response', flag: '🦠', date: 'Status Not Refreshed', type: 'Public Health', risk: 'CRITICAL', note: 'Last: Congo govt 11,042 cases / 5,387 deaths (10 Nov).', color: '#ff3b3b' },
@@ -154,7 +154,7 @@ export const content = {
     { country: 'Angola', flag: '🇦🇴', primary: 'Oil', exposure: 'VERY HIGH', gdpShare: '45%', revenueShare: '80%', price2026: 'Last $83-88', fiscalBreakeven: '$78/bbl (est.)', breakevenNote: 'NEAR EST. BREAKEVEN — STALE PRICE', trend: '↓', risk: 'MEDIUM' },
     { country: 'Ghana', flag: '🇬🇭', primary: 'Gold/Oil/Cocoa', exposure: 'MEDIUM', gdpShare: '15%', revenueShare: '35%', price2026: '~$3,748/oz (4 Dec, stale)', fiscalBreakeven: '$1,800/oz (est.)', breakevenNote: 'GOLD NOT REFRESHED — FAR BELOW JAN RECORD', trend: '↔️', risk: 'MEDIUM' },
     { country: 'Zambia', flag: '🇿🇲', primary: 'Copper', exposure: 'VERY HIGH', gdpShare: '12%', revenueShare: '70%', price2026: '~$12,950/t (26 Oct, stale)', fiscalBreakeven: '$5.50/lb (est.)', breakevenNote: 'COPPER NOT RE-CHECKED SINCE 26 OCT', trend: '→', risk: 'MEDIUM' },
-    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,748/oz (4 Dec, stale)', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'MINING -5.9% IN Q3 — RAND R17.45 (11 DEC)', trend: '↓', risk: 'MEDIUM' },
+    { country: 'South Africa', flag: '🇿🇦', primary: 'Gold/Platinum', exposure: 'HIGH', gdpShare: '8%', revenueShare: '40%', price2026: '~$3,748/oz (4 Dec, stale)', fiscalBreakeven: '$1,600/oz (est.)', breakevenNote: 'FUEL INFLATION 45.2% — PETROL CUT R3.52/L DUE — RAND R17.45 (11 DEC)', trend: '↓', risk: 'MEDIUM' },
     { country: 'DRC', flag: '🇨🇩', primary: 'Cobalt/Copper/Gold', exposure: 'VERY HIGH', gdpShare: '35%', revenueShare: '70%', price2026: 'Cobalt not re-checked', fiscalBreakeven: 'N/A', breakevenNote: 'FRN ADVANCE ON UVIRA (7-8 DEC) — EBOLA STATUS NOT REFRESHED', trend: '↓', risk: 'CRITICAL' },
     { country: 'Egypt', flag: '🇪🇬', primary: 'Gas/Suez/Tourism', exposure: 'MEDIUM', gdpShare: '12%', revenueShare: '35%', price2026: 'EGP 54.15 (9 Nov, stale)', fiscalBreakeven: 'N/A', breakevenNote: 'POUND LEVEL NOT VERIFIED SINCE 9 NOV — CBE 17 DEC', trend: '→', risk: 'MEDIUM' },
   ],
@@ -163,7 +163,7 @@ export const content = {
     { country: 'DRC', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'FRN ADVANCE ON UVIRA (7-8 DEC) — CONTACT GROUP DEMANDS RWANDA WITHDRAW', color: '#ff3b3b' },
     { country: 'SUDAN', cds: 0, delta: 'N/A', bond: 'N/A', fx: 'N/A', signal: 'EGYPT BORDER BUILD-UP WARNING (7 DEC) — UNVERIFIED', color: '#ff3b3b' },
     { country: 'ETHIOPIA', cds: 550, delta: '+98', bond: '-5.4pts', fx: '-0.9%', signal: 'STATUS NOT REFRESHED', color: '#ff3b3b' },
-    { country: 'SOUTH AFRICA', cds: 185, delta: '+18', bond: '+0.8pts', fx: '-6.4%', signal: 'FITCH OUTCOME UNCONFIRMED — RAND R17.45 (11 DEC) — CPI 16 DEC', color: '#f5a623' },
+    { country: 'SOUTH AFRICA', cds: 185, delta: '+18', bond: '+0.8pts', fx: '-6.4%', signal: 'CPI 5.4% — CORE 4.3% — FITCH OUTCOME UNCONFIRMED — RAND R17.45 (11 DEC)', color: '#f5a623' },
     { country: 'NIGERIA', cds: 350, delta: '+20', bond: '-1.0pts', fx: '-2.9%', signal: 'CBN HOLD 23% — NAIRA UNVERIFIED (1,394 SINGLE SOURCE)', color: '#f5a623' },
     { country: 'KENYA', cds: 205, delta: '+35', bond: '-1.9pts', fx: '0.0%', signal: 'SHILLING FLAT 129.96 (12 NOV) — CPI 7.3%', color: '#f5a623' },
     { country: 'EGYPT', cds: 0, delta: 'N/A', bond: 'N/A', fx: '-1%', signal: 'POUND LAST VERIFIED 54.15 (9 NOV) — CBE 17 DEC', color: '#f5a623' },
